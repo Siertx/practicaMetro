@@ -1,0 +1,15 @@
+# CLion / CMake build artifacts
+cmake-build-*/
+build/
+.idea/
+
+# Binarios y objetos compilados
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
